@@ -1,4 +1,5 @@
 ¡Hola a todos!
+
 Mi nombre es Daniel y estudiando programación y marketing en [Platzi](https://platzi.com/).
 
 Hace poco tomé el curso de [Git y GitHub](https://platzi.com/clases/git-github/) y me di cuenta de lo útiles que pueden ser estas herramientas y de todo el potencial que tienen.
